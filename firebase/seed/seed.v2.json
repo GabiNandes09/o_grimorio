@@ -1,0 +1,3262 @@
+{
+  "types": [
+    {
+      "id": 1,
+      "name": "Acerto"
+    },
+    {
+      "id": 2,
+      "name": "Erro"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Cortante"
+    },
+    {
+      "id": 2,
+      "name": "Perfurante"
+    },
+    {
+      "id": 3,
+      "name": "Concussão"
+    },
+    {
+      "id": 4,
+      "name": "Ataque a distância"
+    },
+    {
+      "id": 5,
+      "name": "Mágico"
+    }
+  ],
+  "criticals": [
+    {
+      "id": "c001",
+      "name": "Tendão rompido",
+      "effect": "A iniciativa do alvo se torna 0, a partir do próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c001"
+      ]
+    },
+    {
+      "id": "c002",
+      "name": "Coxa furada",
+      "effect": "A iniciativa do alvo se torna 0, a partir do próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c002"
+      ]
+    },
+    {
+      "id": "c003",
+      "name": "Pancada no joelho",
+      "effect": "A iniciativa do alvo se torna 0, a partir do próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c003"
+      ]
+    },
+    {
+      "id": "c004",
+      "name": "Medo arcano",
+      "effect": "A iniciativa do alvo se torna 0, a partir do próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c004"
+      ]
+    },
+    {
+      "id": "c005",
+      "name": "Flecha no pé",
+      "effect": "A iniciativa do alvo se torna 0, a partir do próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c005"
+      ]
+    },
+    {
+      "id": "c006",
+      "name": "Derrame ocular",
+      "effect": "Constituição CD 15, o alvo fica cego até tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c006"
+      ]
+    },
+    {
+      "id": "c007",
+      "name": "Punhalada",
+      "effect": "Constituição CD 15, se falhar, você dá um AdO no alvo",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c007"
+      ]
+    },
+    {
+      "id": "c008",
+      "name": "Touché",
+      "effect": "Constituição CD 15, se falhar, você dá um AdO no alvo",
+      "typeId": 1,
+      "categoryIds": [
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c008"
+      ]
+    },
+    {
+      "id": "c009",
+      "name": "Giro de lâmina",
+      "effect": "Constituição CD 15, se falhar, você dá um AdO no alvo",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c009"
+      ]
+    },
+    {
+      "id": "c010",
+      "name": "Fígado perfurado",
+      "effect": "Durante o próximo descanso longo, o alvo recupera apenas metade dos pontos de vida. Caso seja um NPC, rerrole",
+      "typeId": 1,
+      "categoryIds": [
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c010"
+      ]
+    },
+    {
+      "id": "c011",
+      "name": "Sobrevida arcana",
+      "effect": "Ganhe pontos de vida temporários iguais ao dobro do seu nível ou Nível de Desafio (mín. 2)",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c011"
+      ]
+    },
+    {
+      "id": "c012",
+      "name": "Senhor do Tempo (Surto de Turno)",
+      "effect": "Ganhe um turno extra",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c012"
+      ]
+    },
+    {
+      "id": "c013",
+      "name": "Empolgado",
+      "effect": "Ganhe uma ação bônus extra neste turno",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c013",
+        "c014",
+        "c015",
+        "c016"
+      ]
+    },
+    {
+      "id": "c014",
+      "name": "Porrada no joelho",
+      "effect": "Movimento diminuído em 5 pés até tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c017"
+      ]
+    },
+    {
+      "id": "c015",
+      "name": "Corte na coxa",
+      "effect": "Movimento diminuído em 5 pés até tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c018"
+      ]
+    },
+    {
+      "id": "c016",
+      "name": "Magia Ecoa III",
+      "effect": "Não gaste slot com a magia lançada; se não usar slot, rerrole",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c019"
+      ]
+    },
+    {
+      "id": "c017",
+      "name": "Vórtex temporal",
+      "effect": "O alvo desaparece. No início de seu próximo turno, ele reaparece no local desocupado mais próximo de onde ele estava",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c020"
+      ]
+    },
+    {
+      "id": "c018",
+      "name": "Pulso mágico",
+      "effect": "O alvo é empurrado 10 pés para trás e fica caído",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c021"
+      ]
+    },
+    {
+      "id": "c019",
+      "name": "Miolo solto",
+      "effect": "O alvo esquece aleatoriamente um idioma até receber tratamento. Se NPC, rerrole",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c022"
+      ]
+    },
+    {
+      "id": "c020",
+      "name": "Beijando o chão",
+      "effect": "O alvo fica caído",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c023"
+      ]
+    },
+    {
+      "id": "c021",
+      "name": "Pregado no lugar",
+      "effect": "O alvo fica Impedido até passar no teste CD 15 de Atletismo",
+      "typeId": 1,
+      "categoryIds": [
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c024"
+      ]
+    },
+    {
+      "id": "c022",
+      "name": "Sensibilidade mágica",
+      "effect": "O alvo ganha vulnerabilidade ao tipo de sua magia até receber tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c025"
+      ]
+    },
+    {
+      "id": "c023",
+      "name": "Bagunça mental",
+      "effect": "O alvo não consegue distinguir seres vivos de mortos até tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c026"
+      ]
+    },
+    {
+      "id": "c024",
+      "name": "Investida intimidadora",
+      "effect": "O alvo não consegue te atacar até o fim do seu próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c027",
+        "c028"
+      ]
+    },
+    {
+      "id": "c025",
+      "name": "Ferimento interno",
+      "effect": "O alvo não pode realizar ações bônus ou reações até realizar tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c029",
+        "c030",
+        "c031"
+      ]
+    },
+    {
+      "id": "c026",
+      "name": "Debi e Loide",
+      "effect": "O alvo não pode se concentrar até o fim do seu próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c032"
+      ]
+    },
+    {
+      "id": "c027",
+      "name": "Descontrole",
+      "effect": "A magia é direcionada a um aliado aleatório",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c033"
+      ]
+    },
+    {
+      "id": "c028",
+      "name": "Nervo pinçado",
+      "effect": "O alvo nunca pode receber vantagem até receber tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c034"
+      ]
+    },
+    {
+      "id": "c029",
+      "name": "Perna quebrada",
+      "effect": "O alvo perde 10 pés de movimento para sempre",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c035"
+      ]
+    },
+    {
+      "id": "c030",
+      "name": "Olho por Olho",
+      "effect": "O alvo só pode atacar você, até te dar a mesma quantidade de dano que você acabou de dar nele.",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c036",
+        "c037",
+        "c038",
+        "c039",
+        "c040"
+      ]
+    },
+    {
+      "id": "c031",
+      "name": "Corte doloroso",
+      "effect": "O alvo só pode usar sua ação ou se mover, nunca os dois, até receber tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c041"
+      ]
+    },
+    {
+      "id": "c032",
+      "name": "Magia de sangue",
+      "effect": "O alvo sofre 1 ponto de dano para cada 2 pontos de dano que você causar a si mesmo agora",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c042"
+      ]
+    },
+    {
+      "id": "c033",
+      "name": "Rosto retalhado",
+      "effect": "O alvo sofre -3 de penalidade em testes de Persuasão e +3 de bônus em Intimidação até tratamento. Se NPC, rerrole",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c043"
+      ]
+    },
+    {
+      "id": "c034",
+      "name": "Cravada nas costas",
+      "effect": "O alvo sofre penalidade de -3 em Força e Destreza até o próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c044"
+      ]
+    },
+    {
+      "id": "c035",
+      "name": "Vertigem",
+      "effect": "O alvo tem 50% de chance de errar seus ataques até receber tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c045"
+      ]
+    },
+    {
+      "id": "c036",
+      "name": "Ferida aberta",
+      "effect": "O PV máximo é reduzido no valor do dano até receber tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c046"
+      ]
+    },
+    {
+      "id": "c037",
+      "name": "Explosão precoce",
+      "effect": "A magia explode em suas mãos, role o dano normalmente e tome metade",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c047"
+      ]
+    },
+    {
+      "id": "c038",
+      "name": "Calor da batalha",
+      "effect": "O próximo ataque d20 que tirar 11 ou mais é tratado como acerto crítico",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c048"
+      ]
+    },
+    {
+      "id": "c039",
+      "name": "Magia Ecoa II",
+      "effect": "Repita a magia gratuitamente (ação e slot) no mesmo turno",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c049"
+      ]
+    },
+    {
+      "id": "c040",
+      "name": "Magia Ecoa I",
+      "effect": "Repita a magia gratuitamente (ação e slot) no próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c050"
+      ]
+    },
+    {
+      "id": "c041",
+      "name": "Guarda aberta",
+      "effect": "Ataques contra você têm vantagem até o início do seu próximo turno",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c051",
+        "c052",
+        "c053",
+        "c054"
+      ]
+    },
+    {
+      "id": "c042",
+      "name": "Segunda chance",
+      "effect": "Jogue um d20: 13+ nada acontece; 12 ou menos role 2 erros críticos",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c055",
+        "c058",
+        "c093",
+        "c094",
+        "c108"
+      ]
+    },
+    {
+      "id": "c043",
+      "name": "Preso na lâmina",
+      "effect": "Se o alvo for de tamanho igual ou menor que você, ele fica agarrado",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c056"
+      ]
+    },
+    {
+      "id": "c044",
+      "name": "Descarga Cerebral",
+      "effect": "Seu alinhamento muda para o contrário (do bem para o mal e vice-versa). Se neutro, faça aleatoriamente",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c057"
+      ]
+    },
+    {
+      "id": "c045",
+      "name": "Magia ampliada",
+      "effect": "Sua magia é conjurada com 1 nível superior",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c059"
+      ]
+    },
+    {
+      "id": "c046",
+      "name": "Fraqueza temporária",
+      "effect": "Todo dano do alvo é reduzido pela metade até o fim do seu próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c060",
+        "c061",
+        "c062",
+        "c063",
+        "c064"
+      ]
+    },
+    {
+      "id": "c047",
+      "name": "Enxaqueca",
+      "effect": "Todos os ataques do alvo são com desvantagem até tratamento",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c065"
+      ]
+    },
+    {
+      "id": "c048",
+      "name": "Golpe amplo",
+      "effect": "Um alvo adjacente recebe dano igual a metade do dano",
+      "typeId": 1,
+      "categoryIds": [
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c066"
+      ]
+    },
+    {
+      "id": "c049",
+      "name": "Cheiro de sangue",
+      "effect": "Uma criatura que você pode ver recebe inspiração",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c067"
+      ]
+    },
+    {
+      "id": "c050",
+      "name": "Aura de proteção",
+      "effect": "Você ganha +2 de CA até o fim do próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c068"
+      ]
+    },
+    {
+      "id": "c051",
+      "name": "Corte limpo",
+      "effect": "Você ganha inspiração",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c069"
+      ]
+    },
+    {
+      "id": "c052",
+      "name": "Magia Vampírica",
+      "effect": "Você ganha metade do dano em pontos de vida",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c070"
+      ]
+    },
+    {
+      "id": "c053",
+      "name": "Resistência física",
+      "effect": "Você ganha resistência a dano cortante, perfurante e concussão até o fim do seu próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c071"
+      ]
+    },
+    {
+      "id": "c054",
+      "name": "Resistência mágica",
+      "effect": "Você ganha resistência a dano mágico até o fim do seu próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c072"
+      ]
+    },
+    {
+      "id": "c055",
+      "name": "Sede de sangue",
+      "effect": "Você pode fazer um ataque com desvantagem ou mover seu deslocamento total",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c073",
+        "c074",
+        "c075"
+      ]
+    },
+    {
+      "id": "c056",
+      "name": "Telepata",
+      "effect": "Você pode se comunicar telepaticamente até o descanso longo. Se NPC, rerrole",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c076"
+      ]
+    },
+    {
+      "id": "c057",
+      "name": "Dobra Planar",
+      "effect": "Você pode se teletransportar a uma distância igual a seu deslocamento",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c077"
+      ]
+    },
+    {
+      "id": "c058",
+      "name": "Antecipação",
+      "effect": "Você pode usar sua ação bônus para usar a ação Preparar",
+      "typeId": 1,
+      "categoryIds": [
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c078"
+      ]
+    },
+    {
+      "id": "c059",
+      "name": "Olhos rápidos",
+      "effect": "Você pode usar a ação Esquivar gratuitamente este turno",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c079",
+        "c080",
+        "c081"
+      ]
+    },
+    {
+      "id": "c060",
+      "name": "Acabei aqui",
+      "effect": "Você pode usar a ação Desengajar gratuitamente este turno",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c082",
+        "c083",
+        "c084"
+      ]
+    },
+    {
+      "id": "c061",
+      "name": "Carrasco",
+      "effect": "Se o dano matar o alvo, ganhe mais um ataque com vantagem e +1 dado de dano",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c085",
+        "c086",
+        "c087"
+      ]
+    },
+    {
+      "id": "c062",
+      "name": "Assustado",
+      "effect": "O alvo não tem reação até o fim de seu próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c088",
+        "c089",
+        "c090",
+        "c091",
+        "c092"
+      ]
+    },
+    {
+      "id": "c063",
+      "name": "Headshot",
+      "effect": "Dobre o dano total",
+      "typeId": 1,
+      "categoryIds": [
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c095"
+      ]
+    },
+    {
+      "id": "c064",
+      "name": "Bambeou",
+      "effect": "CD 15 Constituição, o alvo fica caído",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c096",
+        "c097",
+        "c098",
+        "c099"
+      ]
+    },
+    {
+      "id": "c065",
+      "name": "Ponto exposto",
+      "effect": "A CA é reduzida em 1 até reparar armadura, pode acumular",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c100",
+        "c101",
+        "c102",
+        "c103"
+      ]
+    },
+    {
+      "id": "c066",
+      "name": "Criar abertura",
+      "effect": "O próximo a atacar este alvo ganha vantagem",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c104",
+        "c105",
+        "c106",
+        "c107"
+      ]
+    },
+    {
+      "id": "c067",
+      "name": "Debi e Loide",
+      "effect": "O alvo não pode se concentrar até o fim do seu próximo turno",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c109"
+      ]
+    },
+    {
+      "id": "c068",
+      "name": "Perdido",
+      "effect": "O próximo ataque d20 que tirar 10 ou menos é tratado como erro crítico",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c110",
+        "c111",
+        "c112",
+        "c113"
+      ]
+    },
+    {
+      "id": "c069",
+      "name": "Avariado",
+      "effect": "Receba -1 em seu modificador de ataque",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c114",
+        "c115",
+        "c116",
+        "c117"
+      ]
+    },
+    {
+      "id": "c070",
+      "name": "Fogo amigo",
+      "effect": "Role dano normalmente contra o aliado mais próximo do alvo",
+      "typeId": 2,
+      "categoryIds": [
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c118"
+      ]
+    },
+    {
+      "id": "c071",
+      "name": "Fogo amigo",
+      "effect": "Role dano normalmente contra o aliado mais próximo do alvo; se não tiver ninguém, rerrole",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c119",
+        "c120",
+        "c121"
+      ]
+    },
+    {
+      "id": "c072",
+      "name": "Ops errei",
+      "effect": "Sorteie qualquer outra magia preparada e lance imediatamente gastando somente o slot já utilizado. Se a magia sorteada for de toque, você gasta na pessoa mais próxima; se não tiver, use em você. Este uso deve priorizar ajudar seus oponentes.",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c122"
+      ]
+    },
+    {
+      "id": "c073",
+      "name": "Droga!",
+      "effect": "Sua arma cai atrás do alvo",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c123",
+        "c124",
+        "c125"
+      ]
+    },
+    {
+      "id": "c074",
+      "name": "Corte profundo",
+      "effect": "Dano extra igual ao seu nível ou ND (mín. 1)",
+      "typeId": 1,
+      "categoryIds": [
+        1
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c126"
+      ]
+    },
+    {
+      "id": "c075",
+      "name": "Estocada profunda",
+      "effect": "Dano extra igual ao seu nível ou ND (mín. 1)",
+      "typeId": 1,
+      "categoryIds": [
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c127"
+      ]
+    },
+    {
+      "id": "c076",
+      "name": "Paulada",
+      "effect": "Dano extra igual ao seu nível ou ND (mín. 1)",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c128"
+      ]
+    },
+    {
+      "id": "c077",
+      "name": "No alvo",
+      "effect": "Dano extra igual ao seu nível ou ND (mín. 1)",
+      "typeId": 1,
+      "categoryIds": [
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c129"
+      ]
+    },
+    {
+      "id": "c078",
+      "name": "Desarmado!",
+      "effect": "A arma do alvo fica caída atrás de você",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c130",
+        "c131",
+        "c132"
+      ]
+    },
+    {
+      "id": "c079",
+      "name": "Grito de guerra!",
+      "effect": "Ganha +1 em seu modificador de ataque",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c133",
+        "c134",
+        "c135",
+        "c136"
+      ]
+    },
+    {
+      "id": "c080",
+      "name": "Escorregou",
+      "effect": "Você fica caído",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c137",
+        "c138",
+        "c139",
+        "c140"
+      ]
+    },
+    {
+      "id": "c081",
+      "name": "A magia pune",
+      "effect": "Você é teletransportado para o local mais próximo do alvo",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c141"
+      ]
+    },
+    {
+      "id": "c082",
+      "name": "Pulso torcido",
+      "effect": "Suas jogadas de ataque perdem o bônus de proficiência até o fim do combate",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c142",
+        "c143",
+        "c144"
+      ]
+    },
+    {
+      "id": "c083",
+      "name": "Energia drenada",
+      "effect": "Role 1d20: se tirar 5 ou menos, perca um slot de magia de seu nível mais alto; caso contrário, perca um slot de magia de seu nível mais baixo",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c145"
+      ]
+    },
+    {
+      "id": "c084",
+      "name": "Pé torcido",
+      "effect": "Seu deslocamento cai pela metade até o fim do encontro",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c146",
+        "c147",
+        "c148"
+      ]
+    },
+    {
+      "id": "c085",
+      "name": "Onda de verdades",
+      "effect": "Você só pode falar a verdade até receber tratamento e não consegue deixar uma pergunta sem resposta",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c149"
+      ]
+    },
+    {
+      "id": "c086",
+      "name": "Braço quebrado",
+      "effect": "Você só pode usar uma das mãos até receber tratamento",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c150",
+        "c151",
+        "c152"
+      ]
+    },
+    {
+      "id": "c087",
+      "name": "Onda de medo",
+      "effect": "Sua próxima ação não pode ser um ataque",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c153",
+        "c154",
+        "c155",
+        "c156"
+      ]
+    },
+    {
+      "id": "c088",
+      "name": "Ego ferido",
+      "effect": "Você não pode atacar outro alvo até que este esteja morto ou derrotado",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c157",
+        "c158",
+        "c159",
+        "c160"
+      ]
+    },
+    {
+      "id": "c089",
+      "name": "A magia move",
+      "effect": "Um aliado aleatório é teletransportado para o lado do alvo",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c161"
+      ]
+    },
+    {
+      "id": "c090",
+      "name": "Transferência de poder",
+      "effect": "O próximo ataque do alvo é tratado como um acerto crítico",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c162"
+      ]
+    },
+    {
+      "id": "c091",
+      "name": "Perturbação mágica",
+      "effect": "Você adquire Cenosilicafobia e passa a ter medo paralisante e irracional de copos vazios (principalmente de bebidas alcoólicas)",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c163"
+      ]
+    },
+    {
+      "id": "c092",
+      "name": "Ataque de Risada Nervosa",
+      "effect": "Ao errar, você começa a rir incontrolavelmente. Precisa passar em um teste de Constituição (CD 12) ou ficará rindo por 1 turno, incapaz de agir.",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c164"
+      ]
+    },
+    {
+      "id": "c093",
+      "name": "Vitimismo",
+      "effect": "Você vira um poço de sentimentos negativos até o descanso longo",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c165",
+        "c166",
+        "c167",
+        "c168",
+        "c169"
+      ]
+    },
+    {
+      "id": "c094",
+      "name": "Dor nas costas",
+      "effect": "Você não consegue realizar um descanso curto até receber tratamento",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c170",
+        "c171",
+        "c172",
+        "c173"
+      ]
+    },
+    {
+      "id": "c095",
+      "name": "Reforço mágico",
+      "effect": "O alvo fica imune a qualquer condição até o fim do encontro",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c174"
+      ]
+    },
+    {
+      "id": "c096",
+      "name": "Tadala de 20",
+      "effect": "O alvo tem seu tamanho aumentado como na magia Aumentar/Reduzir, até o fim do encontro",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c175"
+      ]
+    },
+    {
+      "id": "c097",
+      "name": "Tão pequeno",
+      "effect": "Você tem seu tamanho reduzido como na magia Aumentar/Reduzir, até o fim do encontro",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c176"
+      ]
+    },
+    {
+      "id": "c098",
+      "name": "Tão pequeno",
+      "effect": "O aliado mais próximo do alvo tem seu tamanho reduzido até o fim do encontro",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c177"
+      ]
+    },
+    {
+      "id": "c099",
+      "name": "Tadala de 20",
+      "effect": "Role 1d6 e use o efeito da magia Aumentar em: 1 - Em você; 2 a 5 - No aliado mais próximo do alvo; 6 - Um aliado à sua escolha",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c178"
+      ]
+    },
+    {
+      "id": "c100",
+      "name": "Costela quebrada",
+      "effect": "Você recebe 1 ponto de dano para cada ação, ação bônus ou reação que fizer, até receber tratamento",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c179",
+        "c180",
+        "c181"
+      ]
+    },
+    {
+      "id": "c101",
+      "name": "Inimigo marcial",
+      "effect": "Você troca de lugar com o alvo e fica caído",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c182",
+        "c183",
+        "c184"
+      ]
+    },
+    {
+      "id": "c102",
+      "name": "Erro de julgamento",
+      "effect": "O alvo não é mais uma ameaça para você até ele te dar algum dano",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c185",
+        "c186",
+        "c187",
+        "c188"
+      ]
+    },
+    {
+      "id": "c103",
+      "name": "Que coisa feia",
+      "effect": "Você fica amedrontado pelo alvo até o fim do seu próximo turno",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c189",
+        "c190",
+        "c191"
+      ]
+    },
+    {
+      "id": "c104",
+      "name": "Sai pra lá!",
+      "effect": "Você é empurrado 10 pés para trás; se passar por alguém, fica caído. Se bater em alguma estrutura, tome 1d6 de dano.",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c192",
+        "c193",
+        "c194"
+      ]
+    },
+    {
+      "id": "c105",
+      "name": "Enterrada",
+      "effect": "Sua arma está presa no chão! É necessária uma ação bônus e um teste CD 15 de Atletismo para retirá-la de lá",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c195",
+        "c196",
+        "c197"
+      ]
+    },
+    {
+      "id": "c106",
+      "name": "Foi mal aí",
+      "effect": "Você desarma um aliado aleatório próximo ao alvo; a arma cai a 10 pés de distância de seu dono",
+      "typeId": 2,
+      "categoryIds": [
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c198"
+      ]
+    },
+    {
+      "id": "c107",
+      "name": "Mordeu a língua",
+      "effect": "Você morde sua língua e não consegue falar até receber tratamento (gemidos são permitidos).",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c199",
+        "c200",
+        "c201",
+        "c202"
+      ]
+    },
+    {
+      "id": "c108",
+      "name": "A magia ensina",
+      "effect": "O alvo aprende a conjurar esta magia, apenas uma vez, sem necessidade de componentes ou foco mágico, até o fim do encontro",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c203"
+      ]
+    },
+    {
+      "id": "c109",
+      "name": "Efeito dominó",
+      "effect": "Você e todos ao seu redor, exceto o alvo, ficam caídos",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c204",
+        "c205",
+        "c206"
+      ]
+    },
+    {
+      "id": "c110",
+      "name": "Sangramento Arterial",
+      "effect": "O alvo recebe 1d4 de dano necrótico no início de cada turno dele, até receber cura mágica ou passar num teste de Medicina CD 10",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c207",
+        "c208"
+      ]
+    },
+    {
+      "id": "c111",
+      "name": "Quebra-Escudos",
+      "effect": "Se o alvo estiver usando escudo, ele o derruba e o escudo é arremessado a 10 pés de distância. Se não, adicione 1d6 de concussão ao dano",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c209"
+      ]
+    },
+    {
+      "id": "c112",
+      "name": "Tiro de Mestre",
+      "effect": "O projétil atravessa o primeiro alvo e acerta uma segunda criatura logo atrás (se houver) com a mesma jogada de ataque",
+      "typeId": 1,
+      "categoryIds": [
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c210"
+      ]
+    },
+    {
+      "id": "c113",
+      "name": "Curto-Circuito Mágico",
+      "effect": "O alvo perde um slot de magia de nível 1 (ou o mais baixo disponível). Se não tiver slots, toma 1d6 de dano psíquico extra",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c211"
+      ]
+    },
+    {
+      "id": "c114",
+      "name": "Grito Desmoralizante",
+      "effect": "Você ruge após o golpe. Todos os inimigos a 30 pés devem passar em Sabedoria CD 13 ou ficam amedrontados até o fim do próximo turno",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c212",
+        "c213"
+      ]
+    },
+    {
+      "id": "c115",
+      "name": "Sifão de Mana",
+      "effect": "Você recupera um slot de magia de nível 1",
+      "typeId": 1,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c214"
+      ]
+    },
+    {
+      "id": "c116",
+      "name": "Impacto Sísmico",
+      "effect": "O chão treme com seu golpe. O alvo e todas as criaturas adjacentes a ele devem passar em Destreza CD 14 ou cairão",
+      "typeId": 1,
+      "categoryIds": [
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c215"
+      ]
+    },
+    {
+      "id": "c117",
+      "name": "Lâmina Dançarina",
+      "effect": "Após o ataque, você pode se mover até metade do seu deslocamento sem provocar ataques de oportunidade",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c216",
+        "c217"
+      ]
+    },
+    {
+      "id": "c118",
+      "name": "Flecha Guiada",
+      "effect": "Sua munição faz uma curva impossível. O alvo não recebe benefícios de cobertura para este ataque. Se o alvo não estiver em cobertura adicione 1d6 de dano perfurante",
+      "typeId": 1,
+      "categoryIds": [
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c218"
+      ]
+    },
+    {
+      "id": "c119",
+      "name": "Espirro Arcano",
+      "effect": "Ao conjurar, você espirra. A magia falha e você fica silenciado (incapaz de falar) até o fim do seu próximo turno",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c219"
+      ]
+    },
+    {
+      "id": "c120",
+      "name": "Cãibra Fulminante",
+      "effect": "Uma dor aguda na panturrilha. Seu deslocamento torna-se 0 até você gastar uma ação para massagear o local",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c220",
+        "c221",
+        "c222"
+      ]
+    },
+    {
+      "id": "c121",
+      "name": "Traição da Empunhadura",
+      "effect": "O suor faz a arma girar na sua mão. Você ataca com desvantagem no próximo turno",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c223",
+        "c224",
+        "c225"
+      ]
+    },
+    {
+      "id": "c122",
+      "name": "Ricochete Azarado",
+      "effect": "O projétil bate numa pedra e volta, acertando você. Tome 1d4 de dano do tipo da arma",
+      "typeId": 2,
+      "categoryIds": [
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c226"
+      ]
+    },
+    {
+      "id": "c123",
+      "name": "Visão Turva",
+      "effect": "Suor ou sangue escorre nos seus olhos. Você fica cego até limpar o rosto (ação bônus)",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c227",
+        "c228",
+        "c229",
+        "c230"
+      ]
+    },
+    {
+      "id": "c124",
+      "name": "Sobrecarga Mental",
+      "effect": "A energia mágica estala em sua mente. Você esquece a magia que tentou lançar até realizar um descanso curto",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c231"
+      ]
+    },
+    {
+      "id": "c125",
+      "name": "Tropeço Tático",
+      "effect": "Você tropeça em seus próprios pés. O alvo ganha vantagem no próximo ataque contra você",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c232",
+        "c233",
+        "c234"
+      ]
+    },
+    {
+      "id": "c126",
+      "name": "Munição Defeituosa",
+      "effect": "A corda do arco arrebenta ou a arma emperra. Requer uma ação para consertar antes de usar novamente",
+      "typeId": 2,
+      "categoryIds": [
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c235"
+      ]
+    },
+    {
+      "id": "c127",
+      "name": "Excesso de Confiança",
+      "effect": "Você tenta um floreio desnecessário e se desequilibra. Fica atordoado até o início do seu próximo turno",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c236",
+        "c237",
+        "c238"
+      ]
+    },
+    {
+      "id": "c128",
+      "name": "Ataque de Pânico",
+      "effect": "Ao errar, você acredita que o inimigo é invencível. Deve usar todo seu movimento para fugir dele na sua próxima chance",
+      "typeId": 2,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c239",
+        "c240",
+        "c241",
+        "c242",
+        "c243"
+      ]
+    },
+    {
+      "id": "c129",
+      "name": "Explosão",
+      "effect": "Ao tentar conjurar sua magia, algo da errado e uma explosão acontece, o barulho te deixa temporariamente surdo. Até receber tratamento, sempre que for conjurar uma magia role 1d4, com 1 a magia falha",
+      "typeId": 2,
+      "categoryIds": [
+        5
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c244"
+      ]
+    },
+    {
+      "id": "c130",
+      "name": "Quase cego",
+      "effect": "Um golpe extremamente próximo aos olhos, o alvo recebe o status Cego",
+      "typeId": 1,
+      "categoryIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "createdBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "updatedBy": {
+        "uid": "seed",
+        "email": null,
+        "displayName": "Importação inicial"
+      },
+      "migratedFrom": [
+        "c245",
+        "c246",
+        "c247",
+        "c248"
+      ]
+    }
+  ]
+}

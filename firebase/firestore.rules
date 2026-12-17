@@ -1,0 +1,209 @@
+rules_version = '2';
+
+// MODELO v2 (categoryIds + active + auditoria) com papéis no Firestore (roles/{uid}).
+// ATENÇÃO: antes de publicar, crie o documento do master com firebase/seed/set-role.mjs,
+// senão ninguém terá acesso de administrador.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- Papéis ----------
+    // O papel de cada pessoa fica em roles/{uid}.role: 'master' | 'editor' | 'none' (ou sem documento = none).
+    // master: grava direto e aprova propostas. editor: enxerga tudo e (em breve) propõe alterações. none: só lê o app.
+    // O master altera os papéis pelo painel (tela Usuários); o primeiro master é criado por
+    // firebase/seed/set-role.mjs, que usa o Admin SDK e ignora estas regras.
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function myRole() {
+      return signedIn() && exists(/databases/$(database)/documents/roles/$(request.auth.uid))
+          ? get(/databases/$(database)/documents/roles/$(request.auth.uid)).data.role
+          : 'none';
+    }
+
+    function isMaster() {
+      return myRole() == 'master';
+    }
+
+    // Equipe: quem enxerga também críticos inativos e o histórico.
+    function isStaff() {
+      return myRole() in ['editor', 'master'];
+    }
+
+    // O "autor" gravado precisa ser quem está logado (não dá para forjar outro usuário).
+    function isMe(actor) {
+      return actor.uid == request.auth.uid
+          && actor.email == request.auth.token.email;
+    }
+
+    // ---------- Tipos e categorias ----------
+    match /types/{id} {
+      allow read: if signedIn();
+      allow write: if isMaster();
+    }
+
+    match /categories/{id} {
+      allow read: if signedIn();
+      allow write: if isMaster();
+    }
+
+    // ---------- Críticos ----------
+    function validCritical(d) {
+      return d.keys().hasOnly(['name', 'effect', 'typeId', 'categoryIds', 'active',
+                               'createdAt', 'createdBy', 'updatedAt', 'updatedBy'])
+          && d.name is string && d.name.size() > 0 && d.name.size() <= 100
+          && d.effect is string && d.effect.size() > 0 && d.effect.size() <= 1000
+          && d.typeId is int
+          && d.categoryIds is list && d.categoryIds.size() > 0 && d.categoryIds.size() <= 20
+          && d.active is bool;
+    }
+
+    match /criticals/{id} {
+      // O app (usuário comum) só enxerga ativos. A query do app precisa filtrar active == true.
+      allow read: if signedIn() && (isStaff() || resource.data.active == true);
+
+      allow create: if isMaster()
+          && validCritical(request.resource.data)
+          && request.resource.data.active == true
+          && isMe(request.resource.data.createdBy)
+          && isMe(request.resource.data.updatedBy)
+          && request.resource.data.createdAt == request.time
+          && request.resource.data.updatedAt == request.time;
+
+      allow update: if isMaster()
+          && validCritical(request.resource.data)
+          && request.resource.data.createdAt == resource.data.createdAt
+          && request.resource.data.createdBy == resource.data.createdBy
+          && isMe(request.resource.data.updatedBy)
+          && request.resource.data.updatedAt == request.time;
+
+      // Escrita direta é só do master. Editores vão propor alterações (em breve) e o master aprova.
+      allow delete: if isMaster();
+    }
+
+    // ---------- Histórico (criticals/{id}/history/{entry}) ----------
+    // Cobre também consultas de grupo de coleção (limpeza de histórico antigo).
+    match /{path=**}/history/{entry} {
+      allow read: if isStaff();
+
+      allow create: if isMaster()
+          // proposedBy/proposalId só existem quando a mudança veio de uma proposta aprovada.
+          && request.resource.data.keys().hasOnly(['action', 'by', 'at', 'data', 'proposedBy', 'proposalId'])
+          && request.resource.data.action in ['create', 'update', 'deactivate', 'reactivate', 'delete']
+          && isMe(request.resource.data.by)
+          && request.resource.data.at == request.time;
+
+      // Histórico nunca é editado.
+      allow update: if false;
+
+      // Só o master apaga, e nunca registros com menos de 30 dias (trilha de auditoria recente é intocável).
+      allow delete: if isMaster()
+          && resource.data.at < request.time - duration.value(30, 'd');
+    }
+
+    // ---------- Propostas (editor propõe, master aprova ou rejeita) ----------
+    // Uma proposta nunca altera o crítico sozinha: só o master, ao aprovar, grava a mudança
+    // (e o histórico) no mesmo lote em que marca a proposta como resolvida.
+    function validSnap(s) {
+      return s is map
+          && s.keys().hasOnly(['name', 'effect', 'typeId', 'categoryIds', 'active'])
+          && s.name is string && s.name.size() > 0 && s.name.size() <= 100
+          && s.effect is string && s.effect.size() > 0 && s.effect.size() <= 1000
+          && s.typeId is int
+          && s.categoryIds is list && s.categoryIds.size() > 0 && s.categoryIds.size() <= 20
+          && s.active is bool;
+    }
+
+    function validProposal(d) {
+      return d.keys().hasOnly(['kind', 'criticalId', 'before', 'after', 'baseUpdatedAt', 'note',
+                               'status', 'createdAt', 'createdBy'])
+          && d.status == 'pending'
+          && d.note is string && d.note.size() <= 500
+          && d.createdAt == request.time
+          && isMe(d.createdBy)
+          && (
+            (d.kind == 'create' && d.criticalId == null && d.before == null
+                && d.baseUpdatedAt == null && validSnap(d.after))
+            || (d.kind == 'update' && d.criticalId is string && validSnap(d.before) && validSnap(d.after)
+                && (d.baseUpdatedAt == null || d.baseUpdatedAt is timestamp))
+            || (d.kind in ['deactivate', 'reactivate', 'delete'] && d.criticalId is string
+                && validSnap(d.before) && d.after == null
+                && (d.baseUpdatedAt == null || d.baseUpdatedAt is timestamp))
+          );
+    }
+
+    match /proposals/{id} {
+      // Master vê todas; editor vê só as próprias (a consulta precisa filtrar createdBy.uid).
+      allow read: if isMaster() || (isStaff() && resource.data.createdBy.uid == request.auth.uid);
+
+      allow create: if myRole() == 'editor' && validProposal(request.resource.data);
+
+      // Resolver: só o master, só uma vez, e sem mexer no conteúdo proposto.
+      allow update: if isMaster()
+          && resource.data.status == 'pending'
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['status', 'resolvedAt', 'resolvedBy', 'resolutionNote'])
+          && request.resource.data.status in ['approved', 'rejected']
+          && request.resource.data.resolvedAt == request.time
+          && isMe(request.resource.data.resolvedBy)
+          && request.resource.data.resolutionNote is string
+          && request.resource.data.resolutionNote.size() <= 500;
+
+      allow delete: if false;
+    }
+
+    // ---------- Papéis dos usuários (gerenciados na tela Usuários, só master) ----------
+    match /roles/{uid} {
+      // Cada pessoa lê o próprio papel (o painel usa isso para saber o que mostrar); o master lê todos.
+      allow get: if signedIn() && (request.auth.uid == uid || isMaster());
+      allow list: if isMaster();
+
+      // O master concede 'editor' ou revoga ('none'). Nunca cria outro master, nunca mexe em
+      // um master existente e nunca no próprio papel.
+      allow create, update: if isMaster()
+          && uid != request.auth.uid
+          && (resource == null || resource.data.role != 'master')
+          && request.resource.data.keys().hasOnly(['role', 'email', 'updatedAt', 'updatedBy'])
+          && request.resource.data.role in ['editor', 'none']
+          && request.resource.data.email is string
+          && request.resource.data.updatedAt == request.time
+          && isMe(request.resource.data.updatedBy);
+
+      allow delete: if false;
+    }
+
+    // Registro de quem mudou o papel de quem. Só o master lê e grava; nunca se edita.
+    match /roleLog/{id} {
+      allow read: if isMaster();
+      allow create: if isMaster()
+          && request.resource.data.keys().hasOnly(['targetUid', 'targetEmail', 'from', 'to', 'by', 'at'])
+          && request.resource.data.to in ['editor', 'none']
+          && request.resource.data.from in ['editor', 'none']
+          && isMe(request.resource.data.by)
+          && request.resource.data.at == request.time;
+      allow update, delete: if false;
+    }
+
+    // Perfil de quem já entrou (app ou painel). É o que alimenta a lista da tela Usuários.
+    function validProfile(d) {
+      return d.keys().hasOnly(['email', 'displayName', 'photoURL', 'lastLoginAt'])
+          && d.email == request.auth.token.email
+          && (!('displayName' in d) || d.displayName is string)
+          && (!('photoURL' in d) || d.photoURL is string)
+          && d.lastLoginAt == request.time;
+    }
+
+    match /users/{uid} {
+      allow get: if signedIn() && (request.auth.uid == uid || isMaster());
+      allow list: if isMaster();
+      allow create, update: if signedIn() && request.auth.uid == uid && validProfile(request.resource.data);
+      allow delete: if false;
+    }
+
+    // Todo o resto fica fechado.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
