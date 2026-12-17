@@ -30,5 +30,12 @@ render.experimental.xml
 # Google Services (e.g. APIs or Firebase)
 google-services.json
 
+# Firebase: chaves de service account e dependencias do script de seed
+serviceAccount*.json
+*-firebase-adminsdk-*.json
+firebase/seed/node_modules/
+firebase/.firebase/
+firebase-debug.log
+
 # Android Profiling
 *.hprof

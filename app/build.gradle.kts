@@ -2,15 +2,15 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
-    id("com.google.devtools.ksp")
+    alias(libs.plugins.google.services)
 }
 
 android {
-    namespace = "com.example.ogrimorio"
+    namespace = "com.rogue.ogrimorio"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.ogrimorio"
+        applicationId = "com.rogue.ogrimorio"
         minSdk = 29
         targetSdk = 36
         versionCode = 1
@@ -71,30 +71,17 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     // DataStore Preferences
     implementation(libs.androidx.datastore.preferences)
-    // Retrofit
-    implementation(libs.retrofit)
-    // Retrofit + Gson Converter
-    implementation(libs.converter.gson)
+    // Firebase (Auth + Firestore), versoes pelo BoM
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.auth)
+    implementation(libs.firebase.firestore)
+    // await() para as Tasks do Firebase
+    implementation(libs.kotlinx.coroutines.play.services)
 
-    ksp(libs.androidx.room.room.compiler)
-    annotationProcessor(libs.androidx.room.room.compiler)
-    // optional - Kotlin Extensions and Coroutines support for Room
-    implementation(libs.androidx.room.ktx)
-
-    // optional - RxJava2 support for Room
-    implementation(libs.androidx.room.rxjava2)
-
-    // optional - RxJava3 support for Room
-    implementation(libs.androidx.room.rxjava3)
-
-    // optional - Guava support for Room, including Optional and ListenableFuture
-    implementation(libs.androidx.room.guava)
-
-    // optional - Test helpers
-    testImplementation(libs.androidx.room.testing)
-
-    // optional - Paging 3 Integration
-    implementation(libs.androidx.room.paging)
+    // Login com Google (Credential Manager)
+    implementation(libs.androidx.credentials)
+    implementation(libs.androidx.credentials.play.services.auth)
+    implementation(libs.googleid)
 
     implementation(libs.androidx.core.splashscreen)
 }

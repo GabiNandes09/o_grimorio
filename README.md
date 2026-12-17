@@ -23,10 +23,11 @@ Os efeitos são curados manualmente com temática medieval e mágica, priorizand
   - Concussão
   - Ataque à Distância
   - Mágico
-- Banco de dados local (Room), totalmente offline
+- Login com conta Google (Firebase Authentication)
+- Críticos armazenados na nuvem (Cloud Firestore), com cache local do Firestore para leituras já feitas
 - Interface imersiva com Jetpack Compose
-- Sorteio ponderado baseado na quantidade de efeitos por categoria
-- Onboarding interativo na primeira execução
+- Sorteio aleatório entre os efeitos do tipo e da categoria escolhidos
+- Personalização de fundo e som
 
 ## 📱 Screenshots
 
@@ -40,7 +41,8 @@ Os efeitos são curados manualmente com temática medieval e mágica, priorizand
 - **UI:** Jetpack Compose [Jetpack Compose](https://developer.android.com/jetpack/compose) (UI Declarativa)
 - **Arquitetura:** MVVM
 - **DI:** Koin [Koin](https://insert-koin.io/)
-- **Persistência:** Room Database [Room Database](https://developer.android.com/training/data-storage/room)
+- **Backend:** Firebase Authentication (Google, via Credential Manager) e Cloud Firestore
+- **Preferências locais:** DataStore
 - **Navegação:** Navigation Compose
 - **Assincronismo:** Coroutines e Flow
 - **Min SDK:** API 29 (Android 10)
@@ -59,9 +61,45 @@ Os efeitos são curados manualmente com temática medieval e mágica, priorizand
 git clone https://github.com/GabiNandes09/o_grimorio.git
 ```
 
-Abra o projeto no Android Studio, aguarde a sincronização do Gradle e execute o aplicativo.
+### Configuração do Firebase
 
-> Na primeira execução, o banco de dados é populado automaticamente.
+O app precisa de um projeto Firebase próprio (o `google-services.json` não é versionado).
+
+1. No [console do Firebase](https://console.firebase.google.com), crie um projeto e adicione um app Android com o pacote `com.rogue.ogrimorio`.
+2. Em **Configurações do projeto > Seus apps**, cadastre o **SHA-1** da sua keystore de debug. Para obtê-lo:
+   ```bash
+   ./gradlew signingReport
+   ```
+3. Em **Authentication > Sign-in method**, ative o provedor **Google**.
+4. Em **Firestore Database**, crie o banco (modo produção).
+5. Baixe o `google-services.json` **depois** de ativar o Google (ele passa a conter o client OAuth web) e coloque em `app/`.
+6. Publique as regras de segurança: `firebase/firestore.rules` (leitura só para logados, escrita bloqueada para clientes).
+
+### Carga inicial dos críticos
+
+Os 248 críticos originais estão em `firebase/seed/seed.json`. Para enviá-los ao Firestore:
+
+1. No console do Firebase, em **Configurações do projeto > Contas de serviço**, gere uma chave privada (**não a commite**).
+2. Na pasta `firebase/seed`:
+   ```powershell
+   npm install
+   $env:GOOGLE_APPLICATION_CREDENTIALS = "C:\caminho\serviceAccount.json"
+   npm run upload
+   ```
+
+O script usa IDs fixos, então pode ser executado de novo sem duplicar documentos.
+
+### Painel web
+
+O conteúdo é gerenciado por um painel web, em repositório próprio: [O_Grimorio_web](https://github.com/GabiNandes09/O_Grimorio_web). O app apenas lê.
+
+### Estrutura no Firestore
+
+| Coleção | Documento | Campos |
+|---|---|---|
+| `types` | `1`, `2` | `id`, `name` (Acerto, Erro) |
+| `categories` | `1`..`5` | `id`, `name` |
+| `criticals` | `c001`..`c248` | `name`, `effect`, `typeId`, `categoryId` |
 
 ## 🗺️ Roadmap e Próximos Passos
 
@@ -78,8 +116,9 @@ O Grimório foi concebido para escalar. O planejamento futuro visa transformar o
 * [ ] **Compartilhamento:** Funcionalidade para exportar o resultado do crítico como imagem ou texto para outros apps (Discord/WhatsApp).
 
 ### Longo Prazo (Cloud & Comunidade)
-* [ ] **Autenticação de Usuário:** Sistema de Login e Criação de Conta.
-* [ ] **API & Cloud Sync:** Migração para arquitetura híbrida, permitindo salvar customizações na nuvem.
+* [X] **Autenticação de Usuário:** Login com Google (Firebase Authentication).
+* [X] **Críticos na nuvem:** Conteúdo servido pelo Cloud Firestore.
+* [ ] **Cloud Sync:** Salvar customizações do usuário (fundo, som, efeitos próprios) na nuvem.
 * [ ] **Sistema de Contribuição:** Usuários poderão enviar seus efeitos criados para uma fila de auditoria. Após aprovação, esses efeitos tornam-se "Registros Padrão" para toda a base de usuários.
 
 ## 📝 Licença

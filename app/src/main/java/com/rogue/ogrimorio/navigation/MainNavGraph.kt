@@ -1,0 +1,22 @@
+package com.rogue.ogrimorio.navigation
+
+import androidx.navigation.NavController
+import androidx.navigation.NavGraphBuilder
+import androidx.navigation.compose.composable
+import androidx.navigation.navigation
+import com.rogue.ogrimorio.ui.presentation.home.HomeUI
+import com.rogue.ogrimorio.ui.presentation.personalize.PersonaliseUI
+
+fun NavGraphBuilder.mainNavGraph(navController: NavController){
+    navigation(
+        startDestination = NavConstants.HOME,
+        route = NavConstants.MAIN_GRAPH
+    ){
+        composable(NavConstants.HOME) {
+            HomeUI()
+        }
+        composable(NavConstants.PERSONALIZAR) {
+            PersonaliseUI()
+        }
+    }
+}
